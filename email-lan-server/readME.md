@@ -61,3 +61,5 @@ Password: (the password you created for them when setting the account up)
 6. Send the email
 
 after sending the email you should see it in the mail box or the mail directory
+<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/a8bac2ff-ed37-4f46-bae8-c50279cb2c9a" />
+
